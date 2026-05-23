@@ -1,0 +1,15 @@
+frontend/
+*.pdf
+*.png
+*.db
+*.db-journal
+*.log
+data/
+__pycache__/
+.venv/
+venv/
+.claude/
+CLAUDE_CODE_PROMPT.txt
+agent_trace.log
+agent_trace_err.log
+agent_worker.log

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env.local
+
+# Database
+*.db
+*.db-journal
+
+# ChromaDB data
+data/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
+
+# Claude Code internals
+.claude/
+CLAUDE_CODE_PROMPT.txt
+
+# Binary assets / test artifacts
+*.png
+*.jpg
+*.jpeg
+*.pdf
